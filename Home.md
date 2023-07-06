@@ -56,13 +56,13 @@ Here is the details of the application.
 
 # Final project video
 <ul>
-  <li><a href="">Project Overview</a></li>
+  <li><a href="https://drive.google.com/file/d/1YNO5GC5gLSnGzMGy4F76mTyuajOiiSaM/view?usp=sharing">Project Overview</a></li>
 </ul>
 
 # Testing video
 <ul>
-  <li><a href="" target="_blank">Unit testing video</a></li>
-  <li><a href="" target="_blank">Ui testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/1uZHTKn_XDLFjRjklxpnbqpp9QtKOfoaw/view?usp=drive_link" target="_blank">Unit testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/1Uto9__FJcuN0aLTplSsyI4E_X20R837J/view?usp=sharing" target="_blank">Ui testing video</a></li>
 </ul>
 
 
