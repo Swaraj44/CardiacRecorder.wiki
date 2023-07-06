@@ -50,7 +50,7 @@ Here is the details of the application.
 <ul>
   <li><a href="https://drive.google.com/file/d/1_J9W4Ha9t-jd7NSoQ8Z1ZnpoWLxqT4x0/view?usp=sharing" target="_blank">UML diagram</a></li>
   
-  <li><a href="" target="_blank">Work distribution</a></li>
+  
  
 </ul>
 
