@@ -56,13 +56,13 @@ Here is the details of the application.
 
 # Final project video
 <ul>
-  <li><a href="https://github.com/Jobair2020/imageResourse/blob/main/overview.mp4">Project Overview</a></li>
+  <li><a href="">Project Overview</a></li>
 </ul>
 
 # Testing video
 <ul>
-  <li><a href="https://drive.google.com/file/d/1iWnZarrodJoNKyFsrxtMuBBl-TofD8ge/view?usp=drive_link" target="_blank">Unit testing video</a></li>
-  <li><a href="https://github.com/Jobair2020/imageResourse/blob/main/UI%20test.mkv" target="_blank">Ui testing video</a></li>
+  <li><a href="" target="_blank">Unit testing video</a></li>
+  <li><a href="" target="_blank">Ui testing video</a></li>
 </ul>
 
 
