@@ -16,7 +16,7 @@ Here is the details of the application.
   </tr>
   <tr> 
     <td>Jobair Al Nahian</td>
-    <td>Swaraj Chandro Biswash</td>
+    <td>Swaraj Chandra Biswas</td>
   </tr>
   <tr> 
     <td>Roll: 1907071</td>
