@@ -12,7 +12,7 @@ Here is the details of the application.
 <table style="border: 1px solid black;">
   <tr> 
     <td><img src = "https://github.com/Jobair2020/imageResourse/blob/main/jobair.jpg" height = "450px" width="400px"/></td>
-    <td><img src = "https://github.com/Jobair2020/imageResourse/blob/main/1swaraj.jpg" height = "450px" width="400px"/></td>
+    <td><img src = "https://github.com/Swaraj44/gfhgjghvjh/blob/main/WhatsApp%20Image%202023-07-06%20at%202.55.45%20PM.jpeg" height = "450px" width="400px"/></td>
   </tr>
   <tr> 
     <td>Jobair Al Nahian</td>
