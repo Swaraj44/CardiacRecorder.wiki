@@ -62,8 +62,8 @@ Here is the details of the application.
 
 # Testing video
 <ul>
-  <li><a href="https://drive.google.com/file/d/1uZHTKn_XDLFjRjklxpnbqpp9QtKOfoaw/view?usp=drive_link" target="_blank">Unit testing laptop</a></li>
-  <li><a href="https://drive.google.com/file/d/1Uto9__FJcuN0aLTplSsyI4E_X20R837J/view?usp=sharing" target="_blank">Ui testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/1uZHTKn_XDLFjRjklxpnbqpp9QtKOfoaw/view?usp=drive_link" target="_blank">Unit testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/1Uto9__FJcuN0aLTplSsyI4E_X20R837J/view?usp=sharing" target="_blank">Ui testing laptop</a></li>
 </ul>
 
 
