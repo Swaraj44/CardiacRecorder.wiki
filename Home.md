@@ -48,14 +48,15 @@ Here is the details of the application.
 
 # Important links
 <ul>
-  <li><a href="https://drive.google.com/file/d/1hcIXrxMYk1qXnZnni1nrANocoXbIxlAa/view?usp=sharing" target="_blank">UML diagram</a></li>
-  <li><a href="" target="_blank">Story Boarding</a></li>
+  <li><a href="https://drive.google.com/file/d/1_J9W4Ha9t-jd7NSoQ8Z1ZnpoWLxqT4x0/view?usp=sharing" target="_blank">UML diagram</a></li>
+  
   <li><a href="" target="_blank">Work distribution</a></li>
  
 </ul>
 
 # Final project video
 <ul>
+
   <li><a href="https://drive.google.com/file/d/1YNO5GC5gLSnGzMGy4F76mTyuajOiiSaM/view?usp=sharing">Project Overview</a></li>
 </ul>
 
