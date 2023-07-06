@@ -48,10 +48,10 @@ Here is the details of the application.
 
 # Important links
 <ul>
-  <li><a href="https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/b25e7000-c122-4908-845b-23d949f13451" target="_blank">UML diagram</a></li>
-  <li><a href="https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/767fb18f-2c34-4069-92fd-486048503914" target="_blank">Story Boarding</a></li>
-  <li><a href="https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/449c5982-f36a-4d34-a4a9-bd2c873034a6" target="_blank">Work distribution</a></li>
-  <li><a href="">Javadoc</a></li>
+  <li><a href="" target="_blank">UML diagram</a></li>
+  <li><a href="" target="_blank">Story Boarding</a></li>
+  <li><a href="" target="_blank">Work distribution</a></li>
+ 
 </ul>
 
 # Final project video
