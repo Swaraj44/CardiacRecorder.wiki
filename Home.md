@@ -23,8 +23,8 @@ Here is the details of the application.
     <td>Roll:1907069</td>
   </tr>
   <tr> 
-    <td>Github account: <a href="https://github.com/Jobair2020">MD. Rabby Islam</a></td>
-    <td>Github account: <a href="https://github.com/Swaraj44">MD. Asifur Rahman</a></td>
+    <td>Github account: <a href="https://github.com/Jobair2020">Jobair Al Nahian</a></td>
+    <td>Github account: <a href="https://github.com/Swaraj44">Swaraj Chandra Biswash</a></td>
   </tr>
 </table>
 
